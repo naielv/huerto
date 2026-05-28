@@ -1,0 +1,8 @@
+---
+publish: true
+title: ¡Bienvenidx a mi huerto!
+created: 2026-05-28T22:41:03.158+02:00
+modified: 2026-05-28T23:04:13.924+02:00
+---
+
+En este huerto encontrarás información que pasa por mi cabeza.
