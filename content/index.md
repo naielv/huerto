@@ -6,3 +6,11 @@ modified: 2026-05-28T23:04:13.924+02:00
 ---
 
 En este huerto encontrarás información que pasa por mi cabeza.
+
+Por ejemplo:
+
+* Como he montado la infraestructura de mi nube
+* Cosas que quiero añadir
+* Proyectos actuales y futuros
+
+Y mucho mas...
