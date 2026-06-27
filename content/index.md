@@ -9,13 +9,18 @@ En este huerto encontrarás información que pasa por mi cabeza.
 
 Por ejemplo:
 
-* Como he montado la infraestructura de mi nube
-* Cosas que quiero añadir
-* Proyectos actuales y futuros
+- Como he montado la infraestructura de mi nube
+- Cosas que quiero añadir
+- Proyectos actuales y futuros
 
 Y mucho mas...
 
 ## Proyectos actuales
-* [[TeleSec]]
-* [[Innercys]]
-	* Sitio web y app de [[Sketaria]]
+
+- [[TeleSec]] y [[Axia4]]
+- [[Innercys]]
+  - Sitio web y app de [[Sketaria]]
+  - Sistema CI/CD mejorado ([[Onedev]]?)
+- [[EuskadiTech]]
+  - [[Ordenador remoto]]
+-
