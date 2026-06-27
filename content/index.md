@@ -17,10 +17,12 @@ Y mucho mas...
 
 ## Proyectos actuales
 
-- [[TeleSec]] y [[Axia4]]
 - [[Innercys]]
   - Sitio web y app de [[Sketaria]]
+  - App para centros educativos - [[Galileo]].
   - Sistema CI/CD mejorado ([[Onedev]]?)
 - [[EuskadiTech]]
   - [[Ordenador remoto]]
--
+  - [[TeleSec]]
+
+* [[Infraestructura 2026]]
